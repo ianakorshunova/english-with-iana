@@ -684,3 +684,10 @@ h1 {
     grid-template-columns: 1fr;
   }
 }
+
+.contact-note {
+    margin-top: 20px;
+    font-size: 13px;
+    line-height: 1.6;
+    opacity: 0.75;
+}
